@@ -4,4 +4,3 @@
     *Setup Guide
     *txt2img
     *img2img
-    *
