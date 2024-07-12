@@ -1,1 +1,1 @@
-Welcome to the EasyArtistry wiki!
+Welcome to the Easy Artistry wiki! Easy Artistry is a project started by Caleb Dodson as an ethical way for artists to use AI image generation as a tool to help in the artistic process.
