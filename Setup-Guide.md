@@ -7,6 +7,7 @@ Requirements:
 - NVIDIA GPU (API support in the works //or maybe done?)
 
 Troubleshooting:
+
 Must have Python 3.10 downloaded BEFORE running for the first time. If issues with python arise, try deleting and redownloading easy artistry and/or python before running again.
 
 “Can't duplicate stable diffusion”: Install git on your machine
