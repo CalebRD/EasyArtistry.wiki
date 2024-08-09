@@ -4,4 +4,5 @@ Some of easy artistry’s artist-friendly features include an invisible watermar
 
 For help on getting started, check out the [Setup Guide] and [Video Tutorials].
 
-[Setup Guide]: https://github.com/CalebRD/EasyArtistry/wiki/Setup_Guide
+[Setup Guide]: https://github.com/CalebRD/EasyArtistry/wiki/Setup-Guide
+[Video Tutorials]: https://github.com/CalebRD/EasyArtistry/wiki/Video-Tutorials
