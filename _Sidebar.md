@@ -3,10 +3,6 @@
 * [For Users]
     * [Setup Guide]
     * [txt2img/img2img]
-    * [Extras]
-    * [PNG info]
-    * [Train]
-    * [Extensions]
     * [Video Tutorials]
 
 [For Developers]: https://github.com/CalebRD/EasyArtistry/wiki/For-Developers-%5BWIP%5D
