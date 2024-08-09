@@ -1,0 +1,1 @@
+<video src="Video Tutorials/Features Within the Txt2Img Tab.mov" width="320" height="240" controls></video>
