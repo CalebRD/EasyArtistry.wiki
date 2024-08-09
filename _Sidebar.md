@@ -7,6 +7,7 @@
     * [PNG info]
     * [Train]
     * [Extensions]
+    * [Video Tutorials]
 
 [For Developers]: https://github.com/CalebRD/EasyArtistry/wiki/For-Developers-%5BWIP%5D
 [For Users]: https://github.com/CalebRD/EasyArtistry/wiki/For-Users-%5BWIP%5D
@@ -17,3 +18,4 @@
 [PNG info]: https://github.com/CalebRD/EasyArtistry/wiki/PNg-info
 [Train]: https://github.com/CalebRD/EasyArtistry/wiki/Train
 [Extensions]: https://github.com/CalebRD/EasyArtistry/wiki/Extensions
+[Video Tutorials]: https://github.com/CalebRD/EasyArtistry/wiki/Video-Tutorials
