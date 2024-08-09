@@ -11,5 +11,5 @@ Must have Python 3.10 downloaded BEFORE running for the first time. If issues wi
 
 “Can't duplicate stable diffusion”: Install git on your machine
 
-[Python]: https://www.python.org/downloads/
+[Python 3.10]: https://www.python.org/downloads/
 [Git]: https://git-scm.com/downloads 
