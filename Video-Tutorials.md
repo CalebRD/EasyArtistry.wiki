@@ -10,5 +10,5 @@ Presets Tutorial:
 [How to use the prompt Efficiently]
 
 
-[How to use the prompt Efficiently]: "https://github.com/CalebRD/EasyArtistry/raw/Video-Tutorials/Video%20Tutorials/How%20to%20Use%20the%20Prompt%20Effeciently.mov"
+[How to use the prompt Efficiently]: https://github.com/CalebRD/EasyArtistry/raw/Video-Tutorials/Video%20Tutorials/How%20to%20Use%20the%20Prompt%20Effeciently.mov
 
